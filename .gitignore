@@ -1,0 +1,7 @@
+.tools/
+data/*.sqlite*
+dist/
+.superpowers/
+.DS_Store
+data/sessions/
+config.local.php
